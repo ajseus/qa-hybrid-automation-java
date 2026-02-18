@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/orders"
+  },
+  "response": {
+    "status": 201,
+    "headers": { "Content-Type": "application/json" },
+    "jsonBody": {
+      "id": "ORD-123",
+      "status": "CREATED",
+      "total": 199.90
+    }
+  }
+}
